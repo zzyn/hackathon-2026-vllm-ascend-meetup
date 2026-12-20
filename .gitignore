@@ -12,3 +12,6 @@ task-2/vllm-ascend-pcp-a2-lab/
 __pycache__/
 *.pyc
 *.lock
+
+# my own drafts, not for the repo
+drafts/
