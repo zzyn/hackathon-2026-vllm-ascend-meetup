@@ -18,7 +18,7 @@
 ## 第 0 步：拿到 4 卡容器并登录
 
 - 任务一的容器只有 2 张卡（NPU 2、4），**跑不了任务二**。向现场老师确认任务二用的 4 卡容器
-- 登录：`ssh -p 40000 root@39.174.138.111`（密码见根目录 `ssh.md`）
+- 登录：`ssh -p <端口> root@<服务器地址>`（密码见根目录 `ssh.md`）
 - 如果还是任务一的容器：先 `pkill -f "vllm serve"` 停掉任务一的服务，再确认卡数
 
 ## 第 1 步：检查环境
@@ -44,7 +44,7 @@ cd vllm-ascend-pcp-a2-lab
 容器连不上 GitHub 时，在 Mac 本机执行：
 
 ```bash
-scp -P 40000 -r task-2/vllm-ascend-pcp-a2-lab root@39.174.138.111:~/zzyn/
+scp -P <端口> -r task-2/vllm-ascend-pcp-a2-lab root@<服务器地址>:~/zzyn/
 ```
 
 **aisbench-client 不在仓库里**，需要放到仓库根目录。先在容器里找：
@@ -59,7 +59,7 @@ ln -s <找到的路径> ./aisbench-client
 把 `run_all.sh` 放到仓库根目录（在 Mac 本机执行）：
 
 ```bash
-scp -P 40000 task-2/run_all.sh root@39.174.138.111:/vllm-workspace/vllm-ascend-pcp-a2-lab/
+scp -P <端口> task-2/run_all.sh root@<服务器地址>:/vllm-workspace/vllm-ascend-pcp-a2-lab/
 ```
 
 ## 第 3 步：实验一 PCP4 batch 调优
