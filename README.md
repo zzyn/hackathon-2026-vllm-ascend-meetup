@@ -4,7 +4,7 @@ My work from the **vLLM-Ascend Meetup, Shanghai (2026-12-20)**: two hands-on tas
 
 | Task | Hardware | Result |
 |---|---|---|
-| 1. Serve Qwen3.8-27B (W8A8) from the vLLM Recipes A2 preset | 2 × 910B2 | Serving in about 5 minutes; caught a Recipe default that returns empty answers |
+| 1. Serve Qwen3.8-27B (W8A8) from the vLLM Recipes A2 preset | 2 × 910B2 | Serving in about 5 minutes; 1.06M tokens of KV cache; 2.81 tokens per decode step with MTP |
 | 2. Prefill Context Parallelism (PCP) vs tensor parallelism (TP) on 32K prompts | 4 × 910B2 | PCP4 with a 4k batch budget prefills 10% faster; TP4 keeps 37% more KV cache |
 
 ## Task 1: Qwen3.8-27B on 2 NPUs
@@ -12,7 +12,7 @@ My work from the **vLLM-Ascend Meetup, Shanghai (2026-12-20)**: two hands-on tas
 ![Task 1 summary](docs/img/vllm-ascend-deploy.webp)
 
 - **Setup.** The Recipes A2 Python preset (TP2, MTP speculative decoding with 3 draft tokens, full-decode graph mode), with two changes: local weights and `--host 127.0.0.1`. W8A8 was picked up from `quant_model_description.json` without `--quantization ascend`.
-- **Catch.** The Recipe's sample request uses `max_tokens: 32`. On this reasoning model the thinking alone took 217 tokens, so the answer comes back empty with `finish_reason: length`. With `max_tokens: 512` the reply finished normally (318 tokens, `finish_reason: stop`).
+- **Why `max_tokens` has to go up.** The meetup guide says to raise the Recipe's sample `max_tokens` from 32 to 512. The reason shows in the response: the model's reasoning alone took 217 tokens, so at 32 the answer would come back empty with `finish_reason: length`. At 512 it finished normally (318 tokens, `finish_reason: stop`).
 - **Memory adds up.** Each card holds 14.56 GiB of weights; the two together match the 29 GB checkpoint on disk. Card 0 has 2 GiB more peak activation than card 1 (3.46 vs 1.42 GiB), so it gets 2 GiB less KV cache. Total KV cache: 1,063,896 tokens, or 4.06 full 262K-token requests.
 - **MTP.** 60.2% of drafted tokens accepted, 2.81 tokens per decode step on average.
 - **Worth reporting.** A Triton kernel for Qwen3.8's linear-attention layers is unavailable and falls back to PyTorch, which the log says stalls graph capture at decode (see the end of this page).
