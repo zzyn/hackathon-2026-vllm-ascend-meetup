@@ -1,0 +1,387 @@
+nohup: ignoring input
+################ pcp4-1k (experiments/exp1-pcp-batch-tuning/serve-pcp4-1k.sh) ################
+启动中，日志：logs/serve-pcp4-1k.log
+服务就绪
+│ Output Token Throughput │ total   │ 1.4842 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 1521.3294 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:23:33,034] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-1k/warmup/20261220_022253/performances/vllm-api-general-stream.
+
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-20 02:23:49,841] [ais_bench] [[32mINFO[0m] Current exp folder: results/pcp4-1k/32k/20261220_022335
+[2026-12-20 02:23:49,842] [ais_bench] [[32mINFO[0m] Keeping the first 4 prompts for dataset [synthetic]
+[2026-12-20 02:23:49,937] [ais_bench] [[32mINFO[0m] Starting inference tasks...
+[2026-12-20 02:23:49,940] [ais_bench] [[32mINFO[0m] Partitioned into 1 tasks.
+[2026-12-20 02:23:49,940] [ais_bench] [[32mINFO[0m] Merging datasets with the same model and inferencer...
+[?1049h[22;0;0t[1;24r(B[m[4l[?7h[?25l[24;1H[?12l[?25h[?1049l[23;0;0t[?1l>[2026-12-20 02:23:49,973] [ais_bench] [[33mWARNING[0m] Can't set cursor because of endwin() returned ERR, running in background mode
+[2026-12-20 02:23:49,974] [ais_bench] [[32mINFO[0m] Launch TasksMonitor, PID: 709500, Refresh interval: 0.5, Run in background: True
+Monitoring tasks progress:   0%|          | 0/1 [00:00<?, ?it/s][2026-12-20 02:23:49,975] [ais_bench] [[33mWARNING[0m] Failed to read status file 'results/pcp4-1k/32k/20261220_022335/status_tmp/tmp_vllm-api-general-stream_synthetic.json': [Errno 2] No such file or directory: 'results/pcp4-1k/32k/20261220_022335/status_tmp/tmp_vllm-api-general-stream_synthetic.json'. Attempting to clear and continuing.
+Monitoring tasks progress: 100%|██████████| 1/1 [01:19<00:00, 79.14s/it]Monitoring tasks progress: 100%|██████████| 1/1 [01:19<00:00, 79.14s/it]
+[2026-12-20 02:25:10,701] [ais_bench] [[32mINFO[0m] Inference tasks completed.
+[2026-12-20 02:25:10,703] [ais_bench] [[32mINFO[0m] Summarizing performance results...
+Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details: 100%|██████████| 4/4 [00:00<00:00,  4.42it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]
+/usr/local/python3.12.13/lib/python3.12/site-packages/plotly/offline/offline.py:150: UserWarning: 
+Unrecognized config options supplied: ['showLink']
+  warnings.warn(
+[2026-12-20 02:25:13,036] [ais_bench] [[32mINFO[0m] Request timeline and concurrency chart saved to results/pcp4-1k/32k/20261220_022335/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:25:13,036] [ais_bench] [[32mINFO[0m] The synthetic_plot has been saved in results/pcp4-1k/32k/20261220_022335/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:25:13,039] [ais_bench] [[32mINFO[0m] Converting performance results for stage...
+[2026-12-20 02:25:13,039] [ais_bench] [[32mINFO[0m] Performance results conversion completed!
+[2026-12-20 02:25:13,039] [ais_bench] [[32mINFO[0m] Starting metrics calculation...
+[2026-12-20 02:25:13,046] [ais_bench] [[32mINFO[0m] Starting common metrics calculation...
+[2026-12-20 02:25:13,046] [ais_bench] [[32mINFO[0m] Adding units to metrics...
+[2026-12-20 02:25:13,046] [ais_bench] [[32mINFO[0m] Performance data calculation completed!
+[2026-12-20 02:25:13,047] [ais_bench] [[32mINFO[0m] Performance Results of task [vllm-api-general-stream/synthetic]: 
+╒══════════════════════════╤═════════╤═══════════════════╤══════════════════╤═══════════════════╤══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═════╕
+│ Performance Parameters   │ Stage   │ Average           │ Min              │ Max               │ Median           │ P75               │ P90               │ P99               │  N  │
+╞══════════════════════════╪═════════╪═══════════════════╪══════════════════╪═══════════════════╪══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═════╡
+│ E2EL                     │ total   │ 37964.9 ms        │ 15249.6 ms       │ 60595.9 ms        │ 38007.1 ms       │ 49319.3 ms        │ 56085.3 ms        │ 60144.8 ms        │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ TTFT                     │ total   │ 37964.7 ms        │ 15249.3 ms       │ 60595.7 ms        │ 38006.9 ms       │ 49319.2 ms        │ 56085.1 ms        │ 60144.7 ms        │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ ITL                      │ total   │ 0.2 ms            │ 0.1 ms           │ 0.3 ms            │ 0.1 ms           │ 0.2 ms            │ 0.2 ms            │ 0.3 ms            │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ InputTokens              │ total   │ 32768.0           │ 32768.0          │ 32768.0           │ 32768.0          │ 32768.0           │ 32768.0           │ 32768.0           │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokens             │ total   │ 1.0               │ 1.0              │ 1.0               │ 1.0              │ 1.0               │ 1.0               │ 1.0               │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokenThroughput    │ total   │ 0.0342 token/s    │ 0.0165 token/s   │ 0.0656 token/s    │ 0.0274 token/s   │ 0.041 token/s     │ 0.0558 token/s    │ 0.0646 token/s    │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ PrefillTokenThroughput   │ total   │ 1121.2014 token/s │ 540.7641 token/s │ 2148.8175 token/s │ 897.6119 token/s │ 1344.2059 token/s │ 1826.9729 token/s │ 2116.6331 token/s │  4  │
+╘══════════════════════════╧═════════╧═══════════════════╧══════════════════╧═══════════════════╧══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═════╛
+╒═════════════════════════╤═════════╤═══════════════════╕
+│ Common Metric           │ Stage   │ Value             │
+╞═════════════════════════╪═════════╪═══════════════════╡
+│ Benchmark Duration      │ total   │ 60645.8359 ms     │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Requests          │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Failed Requests         │ total   │ 0                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Success Requests        │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Concurrency             │ total   │ 2.504             │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Max Concurrency         │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Request Throughput      │ total   │ 0.066 req/s       │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Input Tokens      │ total   │ 131072            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Generated Tokens  │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Input Token Throughput  │ total   │ 2161.2696 token/s │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Output Token Throughput │ total   │ 0.066 token/s     │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 2161.3355 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:25:13,054] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-1k/32k/20261220_022335/performances/vllm-api-general-stream.
+
+################ pcp4-4k (experiments/exp1-pcp-batch-tuning/serve-pcp4-4k.sh) ################
+启动中，日志：logs/serve-pcp4-4k.log
+服务就绪
+│ Output Token Throughput │ total   │ 1.5638 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 1602.9078 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:27:54,350] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-4k/warmup/20261220_022714/performances/vllm-api-general-stream.
+
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-20 02:28:11,601] [ais_bench] [[32mINFO[0m] Current exp folder: results/pcp4-4k/32k/20261220_022756
+[2026-12-20 02:28:11,602] [ais_bench] [[32mINFO[0m] Keeping the first 4 prompts for dataset [synthetic]
+[2026-12-20 02:28:11,698] [ais_bench] [[32mINFO[0m] Starting inference tasks...
+[2026-12-20 02:28:11,701] [ais_bench] [[32mINFO[0m] Partitioned into 1 tasks.
+[2026-12-20 02:28:11,701] [ais_bench] [[32mINFO[0m] Merging datasets with the same model and inferencer...
+[?1049h[22;0;0t[1;24r(B[m[4l[?7h[?25l[24;1H[?12l[?25h[?1049l[23;0;0t[?1l>[2026-12-20 02:28:11,739] [ais_bench] [[33mWARNING[0m] Can't set cursor because of endwin() returned ERR, running in background mode
+[2026-12-20 02:28:11,739] [ais_bench] [[32mINFO[0m] Launch TasksMonitor, PID: 711521, Refresh interval: 0.5, Run in background: True
+Monitoring tasks progress:   0%|          | 0/1 [00:00<?, ?it/s][2026-12-20 02:28:11,741] [ais_bench] [[33mWARNING[0m] Failed to read status file 'results/pcp4-4k/32k/20261220_022756/status_tmp/tmp_vllm-api-general-stream_synthetic.json': [Errno 2] No such file or directory: 'results/pcp4-4k/32k/20261220_022756/status_tmp/tmp_vllm-api-general-stream_synthetic.json'. Attempting to clear and continuing.
+Monitoring tasks progress: 100%|██████████| 1/1 [01:11<00:00, 71.08s/it]Monitoring tasks progress: 100%|██████████| 1/1 [01:11<00:00, 71.08s/it]
+[2026-12-20 02:29:24,387] [ais_bench] [[32mINFO[0m] Inference tasks completed.
+[2026-12-20 02:29:24,390] [ais_bench] [[32mINFO[0m] Summarizing performance results...
+Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details: 100%|██████████| 4/4 [00:00<00:00,  4.42it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]
+/usr/local/python3.12.13/lib/python3.12/site-packages/plotly/offline/offline.py:150: UserWarning: 
+Unrecognized config options supplied: ['showLink']
+  warnings.warn(
+[2026-12-20 02:29:26,742] [ais_bench] [[32mINFO[0m] Request timeline and concurrency chart saved to results/pcp4-4k/32k/20261220_022756/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:29:26,743] [ais_bench] [[32mINFO[0m] The synthetic_plot has been saved in results/pcp4-4k/32k/20261220_022756/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:29:26,745] [ais_bench] [[32mINFO[0m] Converting performance results for stage...
+[2026-12-20 02:29:26,746] [ais_bench] [[32mINFO[0m] Performance results conversion completed!
+[2026-12-20 02:29:26,746] [ais_bench] [[32mINFO[0m] Starting metrics calculation...
+[2026-12-20 02:29:26,753] [ais_bench] [[32mINFO[0m] Starting common metrics calculation...
+[2026-12-20 02:29:26,753] [ais_bench] [[32mINFO[0m] Adding units to metrics...
+[2026-12-20 02:29:26,753] [ais_bench] [[32mINFO[0m] Performance data calculation completed!
+[2026-12-20 02:29:26,754] [ais_bench] [[32mINFO[0m] Performance Results of task [vllm-api-general-stream/synthetic]: 
+╒══════════════════════════╤═════════╤═══════════════════╤══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═════╕
+│ Performance Parameters   │ Stage   │ Average           │ Min              │ Max               │ Median            │ P75               │ P90               │ P99               │  N  │
+╞══════════════════════════╪═════════╪═══════════════════╪══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═════╡
+│ E2EL                     │ total   │ 32843.5 ms        │ 13239.7 ms       │ 52445.6 ms        │ 32844.4 ms        │ 42645.3 ms        │ 48525.4 ms        │ 52053.6 ms        │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ TTFT                     │ total   │ 32843.4 ms        │ 13239.5 ms       │ 52445.4 ms        │ 32844.3 ms        │ 42645.1 ms        │ 48525.3 ms        │ 52053.4 ms        │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ ITL                      │ total   │ 0.1 ms            │ 0.1 ms           │ 0.2 ms            │ 0.1 ms            │ 0.1 ms            │ 0.2 ms            │ 0.2 ms            │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ InputTokens              │ total   │ 32768.0           │ 32768.0          │ 32768.0           │ 32768.0           │ 32768.0           │ 32768.0           │ 32768.0           │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokens             │ total   │ 1.0               │ 1.0              │ 1.0               │ 1.0               │ 1.0               │ 1.0               │ 1.0               │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokenThroughput    │ total   │ 0.0395 token/s    │ 0.0191 token/s   │ 0.0755 token/s    │ 0.0317 token/s    │ 0.0474 token/s    │ 0.0643 token/s    │ 0.0744 token/s    │  4  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ PrefillTokenThroughput   │ total   │ 1294.3502 token/s │ 624.8016 token/s │ 2475.0204 token/s │ 1038.7893 token/s │ 1552.8399 token/s │ 2106.1482 token/s │ 2438.1332 token/s │  4  │
+╘══════════════════════════╧═════════╧═══════════════════╧══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═════╛
+╒═════════════════════════╤═════════╤═══════════════════╕
+│ Common Metric           │ Stage   │ Value             │
+╞═════════════════════════╪═════════╪═══════════════════╡
+│ Benchmark Duration      │ total   │ 52496.3132 ms     │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Requests          │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Failed Requests         │ total   │ 0                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Success Requests        │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Concurrency             │ total   │ 2.5025            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Max Concurrency         │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Request Throughput      │ total   │ 0.0762 req/s      │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Input Tokens      │ total   │ 131072            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Generated Tokens  │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Input Token Throughput  │ total   │ 2496.7849 token/s │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Output Token Throughput │ total   │ 0.0762 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 2496.8611 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:29:26,761] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-4k/32k/20261220_022756/performances/vllm-api-general-stream.
+
+################ pcp4-8k (experiments/exp1-pcp-batch-tuning/serve-pcp4-8k.sh) ################
+启动中，日志：logs/serve-pcp4-8k.log
+服务就绪
+│ Output Token Throughput │ total   │ 1.5926 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 1632.4064 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:32:13,034] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-8k/warmup/20261220_023133/performances/vllm-api-general-stream.
+
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-20 02:32:30,018] [ais_bench] [[32mINFO[0m] Current exp folder: results/pcp4-8k/32k/20261220_023215
+[2026-12-20 02:32:30,019] [ais_bench] [[32mINFO[0m] Keeping the first 4 prompts for dataset [synthetic]
+[2026-12-20 02:32:30,116] [ais_bench] [[32mINFO[0m] Starting inference tasks...
+[2026-12-20 02:32:30,118] [ais_bench] [[32mINFO[0m] Partitioned into 1 tasks.
+[2026-12-20 02:32:30,118] [ais_bench] [[32mINFO[0m] Merging datasets with the same model and inferencer...
+[?1049h[22;0;0t[1;24r(B[m[4l[?7h[?25l[24;1H[?12l[?25h[?1049l[23;0;0t[?1l>[2026-12-20 02:32:30,155] [ais_bench] [[33mWARNING[0m] Can't set cursor because of endwin() returned ERR, running in background mode
+[2026-12-20 02:32:30,155] [ais_bench] [[32mINFO[0m] Launch TasksMonitor, PID: 713570, Refresh interval: 0.5, Run in background: True
+Monitoring tasks progress:   0%|          | 0/1 [00:00<?, ?it/s][2026-12-20 02:32:30,157] [ais_bench] [[33mWARNING[0m] Failed to read status file 'results/pcp4-8k/32k/20261220_023215/status_tmp/tmp_vllm-api-general-stream_synthetic.json': [Errno 2] No such file or directory: 'results/pcp4-8k/32k/20261220_023215/status_tmp/tmp_vllm-api-general-stream_synthetic.json'. Attempting to clear and continuing.
+Monitoring tasks progress: 100%|██████████| 1/1 [01:31<00:00, 91.12s/it]Monitoring tasks progress: 100%|██████████| 1/1 [01:31<00:00, 91.12s/it]
+[2026-12-20 02:34:02,886] [ais_bench] [[32mINFO[0m] Inference tasks completed.
+[2026-12-20 02:34:02,888] [ais_bench] [[32mINFO[0m] Summarizing performance results...
+Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details: 100%|██████████| 4/4 [00:00<00:00,  4.42it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]
+/usr/local/python3.12.13/lib/python3.12/site-packages/plotly/offline/offline.py:150: UserWarning: 
+Unrecognized config options supplied: ['showLink']
+  warnings.warn(
+[2026-12-20 02:34:05,241] [ais_bench] [[32mINFO[0m] Request timeline and concurrency chart saved to results/pcp4-8k/32k/20261220_023215/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:34:05,242] [ais_bench] [[32mINFO[0m] The synthetic_plot has been saved in results/pcp4-8k/32k/20261220_023215/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:34:05,245] [ais_bench] [[32mINFO[0m] Converting performance results for stage...
+[2026-12-20 02:34:05,245] [ais_bench] [[32mINFO[0m] Performance results conversion completed!
+[2026-12-20 02:34:05,245] [ais_bench] [[32mINFO[0m] Starting metrics calculation...
+[2026-12-20 02:34:05,252] [ais_bench] [[32mINFO[0m] Starting common metrics calculation...
+[2026-12-20 02:34:05,252] [ais_bench] [[32mINFO[0m] Adding units to metrics...
+[2026-12-20 02:34:05,252] [ais_bench] [[32mINFO[0m] Performance data calculation completed!
+[2026-12-20 02:34:05,254] [ais_bench] [[32mINFO[0m] Performance Results of task [vllm-api-general-stream/synthetic]: 
+╒══════════════════════════╤═════════╤══════════════════╤══════════════════╤═══════════════════╤══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═════╕
+│ Performance Parameters   │ Stage   │ Average          │ Min              │ Max               │ Median           │ P75               │ P90               │ P99               │  N  │
+╞══════════════════════════╪═════════╪══════════════════╪══════════════════╪═══════════════════╪══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═════╡
+│ E2EL                     │ total   │ 46695.9 ms       │ 17932.1 ms       │ 72203.8 ms        │ 48323.9 ms       │ 60672.1 ms        │ 67591.1 ms        │ 71742.6 ms        │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ TTFT                     │ total   │ 46695.7 ms       │ 17931.8 ms       │ 72203.7 ms        │ 48323.8 ms       │ 60672.0 ms        │ 67591.0 ms        │ 71742.4 ms        │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ ITL                      │ total   │ 0.2 ms           │ 0.1 ms           │ 0.3 ms            │ 0.1 ms           │ 0.2 ms            │ 0.3 ms            │ 0.3 ms            │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ InputTokens              │ total   │ 32768.0          │ 32768.0          │ 32768.0           │ 32768.0          │ 32768.0           │ 32768.0           │ 32768.0           │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokens             │ total   │ 1.0              │ 1.0              │ 1.0               │ 1.0              │ 1.0               │ 1.0               │ 1.0               │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokenThroughput    │ total   │ 0.0281 token/s   │ 0.0138 token/s   │ 0.0558 token/s    │ 0.0214 token/s   │ 0.0328 token/s    │ 0.0466 token/s    │ 0.0548 token/s    │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ PrefillTokenThroughput   │ total   │ 920.1823 token/s │ 453.8272 token/s │ 1827.3711 token/s │ 699.7655 token/s │ 1074.0288 token/s │ 1526.0342 token/s │ 1797.2374 token/s │  4  │
+╘══════════════════════════╧═════════╧══════════════════╧══════════════════╧═══════════════════╧══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═════╛
+╒═════════════════════════╤═════════╤═══════════════════╕
+│ Common Metric           │ Stage   │ Value             │
+╞═════════════════════════╪═════════╪═══════════════════╡
+│ Benchmark Duration      │ total   │ 72253.7697 ms     │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Requests          │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Failed Requests         │ total   │ 0                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Success Requests        │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Concurrency             │ total   │ 2.5851            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Max Concurrency         │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Request Throughput      │ total   │ 0.0554 req/s      │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Input Tokens      │ total   │ 131072            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Generated Tokens  │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Input Token Throughput  │ total   │ 1814.0507 token/s │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Output Token Throughput │ total   │ 0.0554 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 1814.106 token/s  │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:34:05,260] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-8k/32k/20261220_023215/performances/vllm-api-general-stream.
+
+################ tp4-4k (experiments/exp2-pcp-vs-tp/serve-tp4.sh) ################
+启动中，日志：logs/serve-tp4-4k.log
+服务就绪
+│ Output Token Throughput │ total   │ 1.1632 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 1192.3209 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:36:47,074] [ais_bench] [[32mINFO[0m] Performance Result files located in results/tp4-4k/warmup/20261220_023606/performances/vllm-api-general-stream.
+
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-20 02:37:04,146] [ais_bench] [[32mINFO[0m] Current exp folder: results/tp4-4k/32k/20261220_023649
+[2026-12-20 02:37:04,148] [ais_bench] [[32mINFO[0m] Keeping the first 4 prompts for dataset [synthetic]
+[2026-12-20 02:37:04,242] [ais_bench] [[32mINFO[0m] Starting inference tasks...
+[2026-12-20 02:37:04,245] [ais_bench] [[32mINFO[0m] Partitioned into 1 tasks.
+[2026-12-20 02:37:04,245] [ais_bench] [[32mINFO[0m] Merging datasets with the same model and inferencer...
+[?1049h[22;0;0t[1;24r(B[m[4l[?7h[?25l[24;1H[?12l[?25h[?1049l[23;0;0t[?1l>[2026-12-20 02:37:04,281] [ais_bench] [[33mWARNING[0m] Can't set cursor because of endwin() returned ERR, running in background mode
+[2026-12-20 02:37:04,281] [ais_bench] [[32mINFO[0m] Launch TasksMonitor, PID: 716066, Refresh interval: 0.5, Run in background: True
+Monitoring tasks progress:   0%|          | 0/1 [00:00<?, ?it/s][2026-12-20 02:37:04,283] [ais_bench] [[33mWARNING[0m] Failed to read status file 'results/tp4-4k/32k/20261220_023649/status_tmp/tmp_vllm-api-general-stream_synthetic.json': [Errno 2] No such file or directory: 'results/tp4-4k/32k/20261220_023649/status_tmp/tmp_vllm-api-general-stream_synthetic.json'. Attempting to clear and continuing.
+Monitoring tasks progress: 100%|██████████| 1/1 [01:15<00:00, 75.58s/it]Monitoring tasks progress: 100%|██████████| 1/1 [01:15<00:00, 75.58s/it]
+[2026-12-20 02:38:21,766] [ais_bench] [[32mINFO[0m] Inference tasks completed.
+[2026-12-20 02:38:21,768] [ais_bench] [[32mINFO[0m] Summarizing performance results...
+Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details: 100%|██████████| 4/4 [00:00<00:00,  4.42it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]
+/usr/local/python3.12.13/lib/python3.12/site-packages/plotly/offline/offline.py:150: UserWarning: 
+Unrecognized config options supplied: ['showLink']
+  warnings.warn(
+[2026-12-20 02:38:24,112] [ais_bench] [[32mINFO[0m] Request timeline and concurrency chart saved to results/tp4-4k/32k/20261220_023649/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:38:24,112] [ais_bench] [[32mINFO[0m] The synthetic_plot has been saved in results/tp4-4k/32k/20261220_023649/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:38:24,115] [ais_bench] [[32mINFO[0m] Converting performance results for stage...
+[2026-12-20 02:38:24,115] [ais_bench] [[32mINFO[0m] Performance results conversion completed!
+[2026-12-20 02:38:24,115] [ais_bench] [[32mINFO[0m] Starting metrics calculation...
+[2026-12-20 02:38:24,123] [ais_bench] [[32mINFO[0m] Starting common metrics calculation...
+[2026-12-20 02:38:24,123] [ais_bench] [[32mINFO[0m] Adding units to metrics...
+[2026-12-20 02:38:24,123] [ais_bench] [[32mINFO[0m] Performance data calculation completed!
+[2026-12-20 02:38:24,124] [ais_bench] [[32mINFO[0m] Performance Results of task [vllm-api-general-stream/synthetic]: 
+╒══════════════════════════╤═════════╤══════════════════╤══════════════════╤═══════════════════╤══════════════════╤═══════════════════╤══════════════════╤═══════════════════╤═════╕
+│ Performance Parameters   │ Stage   │ Average          │ Min              │ Max               │ Median           │ P75               │ P90              │ P99               │  N  │
+╞══════════════════════════╪═════════╪══════════════════╪══════════════════╪═══════════════════╪══════════════════╪═══════════════════╪══════════════════╪═══════════════════╪═════╡
+│ E2EL                     │ total   │ 36125.6 ms       │ 14555.1 ms       │ 57697.2 ms        │ 36125.0 ms       │ 46911.9 ms        │ 53383.1 ms       │ 57265.8 ms        │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼─────┤
+│ TTFT                     │ total   │ 36125.4 ms       │ 14554.9 ms       │ 57697.1 ms        │ 36124.9 ms       │ 46911.8 ms        │ 53383.0 ms       │ 57265.7 ms        │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼─────┤
+│ ITL                      │ total   │ 0.2 ms           │ 0.1 ms           │ 0.3 ms            │ 0.1 ms           │ 0.2 ms            │ 0.2 ms           │ 0.3 ms            │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼─────┤
+│ InputTokens              │ total   │ 32768.0          │ 32768.0          │ 32768.0           │ 32768.0          │ 32768.0           │ 32768.0          │ 32768.0           │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼─────┤
+│ OutputTokens             │ total   │ 1.0              │ 1.0              │ 1.0               │ 1.0              │ 1.0               │ 1.0              │ 1.0               │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼─────┤
+│ OutputTokenThroughput    │ total   │ 0.0359 token/s   │ 0.0173 token/s   │ 0.0687 token/s    │ 0.0288 token/s   │ 0.0431 token/s    │ 0.0585 token/s   │ 0.0677 token/s    │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼──────────────────┼───────────────────┼─────┤
+│ PrefillTokenThroughput   │ total   │ 1177.074 token/s │ 567.9313 token/s │ 2251.3456 token/s │ 944.5096 token/s │ 1412.2441 token/s │ 1915.705 token/s │ 2217.7815 token/s │  4  │
+╘══════════════════════════╧═════════╧══════════════════╧══════════════════╧═══════════════════╧══════════════════╧═══════════════════╧══════════════════╧═══════════════════╧═════╛
+╒═════════════════════════╤═════════╤═══════════════════╕
+│ Common Metric           │ Stage   │ Value             │
+╞═════════════════════════╪═════════╪═══════════════════╡
+│ Benchmark Duration      │ total   │ 57747.6542 ms     │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Requests          │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Failed Requests         │ total   │ 0                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Success Requests        │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Concurrency             │ total   │ 2.5023            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Max Concurrency         │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Request Throughput      │ total   │ 0.0693 req/s      │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Input Tokens      │ total   │ 131072            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Generated Tokens  │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Input Token Throughput  │ total   │ 2269.7372 token/s │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Output Token Throughput │ total   │ 0.0693 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 2269.8065 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:38:24,130] [ais_bench] [[32mINFO[0m] Performance Result files located in results/tp4-4k/32k/20261220_023649/performances/vllm-api-general-stream.
+
+
+########## 汇总（results/summary.txt）##########
+== pcp4-1k ==
+  [serve] (Worker_PCP0_EP0 pid=707768) INFO 12-20 02:22:41 [model_runner.py:441] Model loading took 26.62 GiB memory and 11.210539 seconds
+  [serve] (Worker_PCP3_EP3 pid=707770) INFO 12-20 02:22:42 [model_runner.py:441] Model loading took 26.62 GiB memory and 11.357580 seconds
+  [serve] (Worker_PCP2_EP2 pid=707771) INFO 12-20 02:22:42 [model_runner.py:441] Model loading took 26.62 GiB memory and 11.756545 seconds
+  [serve] (Worker_PCP1_EP1 pid=707769) INFO 12-20 02:22:42 [model_runner.py:441] Model loading took 26.62 GiB memory and 11.884759 seconds
+  [serve] (Worker_PCP0_EP0 pid=707768) INFO 12-20 02:22:47 [worker.py:837] Available KV cache memory: 23.11 GiB
+  [serve] (EngineCore pid=707634) INFO 12-20 02:22:48 [kv_cache_utils.py:1168] NPU KV cache size: 1,973,355 tokens, Maximum concurrency for 131,200 tokens per request: 15.04x
+  [serve] (Worker_PCP0_EP0 pid=707768) INFO 12-20 02:22:49 [worker.py:1144] Free memory on device (60.53/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.62 GiB for weights, 1.57 GiB for peak activation, 0.53 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=24652979712` (22.96 GiB) to fit into requested memory, or `--kv-cache-memory=34010783232` (31.68 GiB) to fully utilize NPU free memory. Current KV cache memory: 23.11 GiB. After warmup: torch reserved memory 49.92 GiB, torch allocated memory 49.73 GiB.
+  [serve] (Worker_PCP2_EP2 pid=707771) INFO 12-20 02:22:49 [worker.py:1144] Free memory on device (60.58/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.62 GiB for weights, 1.57 GiB for peak activation, 0.53 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=24653073920` (22.96 GiB) to fit into requested memory, or `--kv-cache-memory=34071256576` (31.73 GiB) to fully utilize NPU free memory. Current KV cache memory: 23.11 GiB. After warmup: torch reserved memory 49.94 GiB, torch allocated memory 49.73 GiB.
+  [serve] (Worker_PCP3_EP3 pid=707770) INFO 12-20 02:22:49 [worker.py:1144] Free memory on device (60.58/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.62 GiB for weights, 1.57 GiB for peak activation, 0.53 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=24652992000` (22.96 GiB) to fit into requested memory, or `--kv-cache-memory=34070801920` (31.73 GiB) to fully utilize NPU free memory. Current KV cache memory: 23.11 GiB. After warmup: torch reserved memory 49.94 GiB, torch allocated memory 49.73 GiB.
+  [serve] (Worker_PCP1_EP1 pid=707769) INFO 12-20 02:22:49 [worker.py:1144] Free memory on device (60.58/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.62 GiB for weights, 1.57 GiB for peak activation, 0.52 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=24653880832` (22.96 GiB) to fit into requested memory, or `--kv-cache-memory=34071232000` (31.73 GiB) to fully utilize NPU free memory. Current KV cache memory: 23.11 GiB. After warmup: torch reserved memory 49.94 GiB, torch allocated memory 49.73 GiB.
+  [bench] │ TTFT                     │ total   │ 37964.7 ms        │ 15249.3 ms       │ 60595.7 ms        │ 38006.9 ms       │ 49319.2 ms        │ 56085.1 ms        │ 60144.7 ms        │  4  │
+  [bench] │ Input Token Throughput  │ total   │ 2161.2696 token/s │
+== pcp4-4k ==
+  [serve] (Worker_PCP3_EP3 pid=709903) INFO 12-20 02:27:03 [model_runner.py:441] Model loading took 26.64 GiB memory and 11.368330 seconds
+  [serve] (Worker_PCP2_EP2 pid=709902) INFO 12-20 02:27:03 [model_runner.py:441] Model loading took 26.64 GiB memory and 11.404573 seconds
+  [serve] (Worker_PCP1_EP1 pid=709901) INFO 12-20 02:27:03 [model_runner.py:441] Model loading took 26.64 GiB memory and 11.520480 seconds
+  [serve] (Worker_PCP0_EP0 pid=709900) INFO 12-20 02:27:03 [model_runner.py:441] Model loading took 26.64 GiB memory and 11.507560 seconds
+  [serve] (Worker_PCP0_EP0 pid=709900) INFO 12-20 02:27:09 [worker.py:837] Available KV cache memory: 19.59 GiB
+  [serve] (EngineCore pid=709850) INFO 12-20 02:27:10 [kv_cache_utils.py:1168] NPU KV cache size: 1,673,469 tokens, Maximum concurrency for 131,200 tokens per request: 12.76x
+  [serve] (Worker_PCP3_EP3 pid=709903) INFO 12-20 02:27:11 [worker.py:1144] Free memory on device (60.59/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.64 GiB for weights, 5.06 GiB for peak activation, 0.53 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=20875206144` (19.44 GiB) to fit into requested memory, or `--kv-cache-memory=30294171136` (28.21 GiB) to fully utilize NPU free memory. Current KV cache memory: 19.59 GiB. After warmup: torch reserved memory 46.43 GiB, torch allocated memory 46.25 GiB.
+  [serve] (Worker_PCP0_EP0 pid=709900) INFO 12-20 02:27:11 [worker.py:1144] Free memory on device (60.53/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.64 GiB for weights, 5.06 GiB for peak activation, 0.52 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=20876922368` (19.44 GiB) to fit into requested memory, or `--kv-cache-memory=30234029568` (28.16 GiB) to fully utilize NPU free memory. Current KV cache memory: 19.59 GiB. After warmup: torch reserved memory 46.47 GiB, torch allocated memory 46.25 GiB.
+  [serve] (Worker_PCP2_EP2 pid=709902) INFO 12-20 02:27:11 [worker.py:1144] Free memory on device (60.58/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.64 GiB for weights, 5.06 GiB for peak activation, 0.52 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=20876279296` (19.44 GiB) to fit into requested memory, or `--kv-cache-memory=30294552064` (28.21 GiB) to fully utilize NPU free memory. Current KV cache memory: 19.59 GiB. After warmup: torch reserved memory 46.43 GiB, torch allocated memory 46.25 GiB.
+  [serve] (Worker_PCP1_EP1 pid=709901) INFO 12-20 02:27:11 [worker.py:1144] Free memory on device (60.58/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.64 GiB for weights, 5.06 GiB for peak activation, 0.52 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=20877467136` (19.44 GiB) to fit into requested memory, or `--kv-cache-memory=30294363648` (28.21 GiB) to fully utilize NPU free memory. Current KV cache memory: 19.59 GiB. After warmup: torch reserved memory 46.43 GiB, torch allocated memory 46.25 GiB.
+  [bench] │ TTFT                     │ total   │ 32843.4 ms        │ 13239.5 ms       │ 52445.4 ms        │ 32844.3 ms        │ 42645.1 ms        │ 48525.3 ms        │ 52053.4 ms        │  4  │
+  [bench] │ Input Token Throughput  │ total   │ 2496.7849 token/s │
+== pcp4-8k ==
+  [serve] (Worker_PCP1_EP1 pid=711921) INFO 12-20 02:31:18 [model_runner.py:441] Model loading took 26.67 GiB memory and 11.610666 seconds
+  [serve] (Worker_PCP2_EP2 pid=711922) INFO 12-20 02:31:18 [model_runner.py:441] Model loading took 26.67 GiB memory and 11.848408 seconds
+  [serve] (Worker_PCP0_EP0 pid=711920) INFO 12-20 02:31:18 [model_runner.py:441] Model loading took 26.67 GiB memory and 11.929450 seconds
+  [serve] (Worker_PCP3_EP3 pid=711923) INFO 12-20 02:31:18 [model_runner.py:441] Model loading took 26.67 GiB memory and 12.069163 seconds
+  [serve] (Worker_PCP0_EP0 pid=711920) INFO 12-20 02:31:26 [worker.py:837] Available KV cache memory: 14.90 GiB
+  [serve] (EngineCore pid=711870) INFO 12-20 02:31:26 [kv_cache_utils.py:1168] NPU KV cache size: 1,271,836 tokens, Maximum concurrency for 131,200 tokens per request: 9.69x
+  [serve] (Worker_PCP0_EP0 pid=711920) INFO 12-20 02:31:27 [worker.py:1144] Free memory on device (60.53/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.67 GiB for weights, 9.72 GiB for peak activation, 0.53 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=15839493632` (14.75 GiB) to fit into requested memory, or `--kv-cache-memory=25197518336` (23.47 GiB) to fully utilize NPU free memory. Current KV cache memory: 14.9 GiB. After warmup: torch reserved memory 41.82 GiB, torch allocated memory 41.59 GiB.
+  [serve] (Worker_PCP2_EP2 pid=711922) INFO 12-20 02:31:27 [worker.py:1144] Free memory on device (60.59/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.67 GiB for weights, 9.72 GiB for peak activation, 0.52 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=15840083456` (14.75 GiB) to fit into requested memory, or `--kv-cache-memory=25258716672` (23.52 GiB) to fully utilize NPU free memory. Current KV cache memory: 14.9 GiB. After warmup: torch reserved memory 41.8 GiB, torch allocated memory 41.59 GiB.
+  [serve] (Worker_PCP1_EP1 pid=711921) INFO 12-20 02:31:27 [worker.py:1144] Free memory on device (60.58/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.67 GiB for weights, 9.72 GiB for peak activation, 0.52 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=15839976960` (14.75 GiB) to fit into requested memory, or `--kv-cache-memory=25257483776` (23.52 GiB) to fully utilize NPU free memory. Current KV cache memory: 14.9 GiB. After warmup: torch reserved memory 41.8 GiB, torch allocated memory 41.59 GiB.
+  [serve] (Worker_PCP3_EP3 pid=711923) INFO 12-20 02:31:27 [worker.py:1144] Free memory on device (60.58/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 26.67 GiB for weights, 9.72 GiB for peak activation, 0.52 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=15840398848` (14.75 GiB) to fit into requested memory, or `--kv-cache-memory=25258524160` (23.52 GiB) to fully utilize NPU free memory. Current KV cache memory: 14.9 GiB. After warmup: torch reserved memory 41.8 GiB, torch allocated memory 41.59 GiB.
+  [bench] │ TTFT                     │ total   │ 46695.7 ms       │ 17931.8 ms       │ 72203.7 ms        │ 48323.8 ms       │ 60672.0 ms        │ 67591.0 ms        │ 71742.4 ms        │  4  │
+  [bench] │ Input Token Throughput  │ total   │ 1814.0507 token/s │
+== tp4-4k ==
+  [serve] (Worker_TP0_EP0 pid=713958) INFO 12-20 02:35:48 [model_runner.py:441] Model loading took 19.3 GiB memory and 10.301628 seconds
+  [serve] (Worker_TP3_EP3 pid=713961) INFO 12-20 02:35:48 [model_runner.py:441] Model loading took 19.3 GiB memory and 10.563972 seconds
+  [serve] (Worker_TP2_EP2 pid=713960) INFO 12-20 02:35:48 [model_runner.py:441] Model loading took 19.3 GiB memory and 10.539281 seconds
+  [serve] (Worker_TP1_EP1 pid=713959) INFO 12-20 02:35:49 [model_runner.py:441] Model loading took 19.3 GiB memory and 10.995781 seconds
+  [serve] (Worker_TP0_EP0 pid=713958) INFO 12-20 02:35:56 [worker.py:837] Available KV cache memory: 26.90 GiB
+  [serve] (EngineCore pid=713925) INFO 12-20 02:35:56 [kv_cache_utils.py:1168] NPU KV cache size: 2,300,016 tokens, Maximum concurrency for 131,200 tokens per request: 17.53x
+  [serve] (Worker_TP3_EP3 pid=713961) INFO 12-20 02:35:57 [worker.py:1144] Free memory on device (60.59/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 19.3 GiB for weights, 4.66 GiB for peak activation, 0.96 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=28728599552` (26.76 GiB) to fit into requested memory, or `--kv-cache-memory=38148776960` (35.53 GiB) to fully utilize NPU free memory. Current KV cache memory: 26.9 GiB. After warmup: torch reserved memory 46.38 GiB, torch allocated memory 46.23 GiB.
+  [serve] (Worker_TP1_EP1 pid=713959) INFO 12-20 02:35:57 [worker.py:1144] Free memory on device (60.59/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 19.3 GiB for weights, 4.66 GiB for peak activation, 0.96 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=28728669184` (26.76 GiB) to fit into requested memory, or `--kv-cache-memory=38147949568` (35.53 GiB) to fully utilize NPU free memory. Current KV cache memory: 26.9 GiB. After warmup: torch reserved memory 46.38 GiB, torch allocated memory 46.23 GiB.
+  [serve] (Worker_TP0_EP0 pid=713958) INFO 12-20 02:35:57 [worker.py:1144] Free memory on device (60.53/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 19.3 GiB for weights, 4.66 GiB for peak activation, 0.96 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=28728484864` (26.76 GiB) to fit into requested memory, or `--kv-cache-memory=38085673984` (35.47 GiB) to fully utilize NPU free memory. Current KV cache memory: 26.9 GiB. After warmup: torch reserved memory 46.38 GiB, torch allocated memory 46.23 GiB.
+  [serve] (Worker_TP2_EP2 pid=713960) INFO 12-20 02:35:57 [worker.py:1144] Free memory on device (60.59/60.96 GiB) on startup. Desired GPU memory utilization is (0.85, 51.81 GiB). Actual usage: 19.3 GiB for weights, 4.66 GiB for peak activation, 0.96 GiB for non-torch memory, 0.0 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=28729213952` (26.76 GiB) to fit into requested memory, or `--kv-cache-memory=38149395456` (35.53 GiB) to fully utilize NPU free memory. Current KV cache memory: 26.9 GiB. After warmup: torch reserved memory 46.38 GiB, torch allocated memory 46.23 GiB.
+  [bench] │ TTFT                     │ total   │ 36125.4 ms       │ 14554.9 ms       │ 57697.1 ms        │ 36124.9 ms       │ 46911.8 ms        │ 53383.0 ms       │ 57265.7 ms        │  4  │
+  [bench] │ Input Token Throughput  │ total   │ 2269.7372 token/s │

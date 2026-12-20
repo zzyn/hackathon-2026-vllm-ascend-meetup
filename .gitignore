@@ -1,0 +1,15 @@
+# 含明文密码的登录信息
+ssh.md
+**/ssh.md
+
+# macOS
+.DS_Store
+
+# 第三方仓库克隆（自带 .git，体积大）：https://github.com/pisceskkk/vllm-ascend-pcp-a2-lab
+task-2/vllm-ascend-pcp-a2-lab/
+task-2/remote/vllm-ascend-pcp-a2-lab/
+
+# 运行时产物
+__pycache__/
+*.pyc
+*.lock
