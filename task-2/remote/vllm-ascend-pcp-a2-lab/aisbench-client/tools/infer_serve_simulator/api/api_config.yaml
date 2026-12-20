@@ -1,0 +1,46 @@
+general:
+  enable_mtp: False # 是否启用mtp场景
+
+stream_latency:
+  ttft: 0.1 # seconds
+  tpot: 0.01 # seconds
+
+text_latency:
+  e2el: 0.2 # seconds
+
+random_dataset:
+  random_content: False # 字符是否随机，不随机默认用'A'构造
+  min_tokens: 10 # 最小长度
+  tokens_per_chunk: 2 # mtp场景
+
+# /metrics 端点配置（用于 spec-decode 异常场景测试）
+# mode 可选值:
+#   error_http       - 返回指定 HTTP 错误码（由 error_code 指定），模拟 /metrics 端点不可达或服务端错误
+#   no_spec          - 返回 200 但不含 vllm:spec_decode 计数器，模拟服务端未开启投机推理
+#   static_counters  - 返回 200 + spec_decode 计数器，但值固定不变（before==after → delta=0），模拟评测窗口内无投机活动
+metrics:
+  mode: static_counters  # error_http | no_spec | static_counters
+  error_code: 503        # mode=error_http 时返回的 HTTP 状态码
+  counters:              # mode=static_counters 时返回的固定计数器值
+    num_drafts: 100
+    num_draft_tokens: 500
+    num_accepted_tokens: 450
+    accepted_per_pos:    # 每个 draft position 的采纳 token 数
+      0: 450
+      1: 400
+      2: 350
+      3: 300
+      4: 250
+
+# Prefix Cache 模拟配置（供 plugins/prefix_cache 冒烟用例使用）
+# 默认关闭，避免影响既有 /metrics 使用者；前缀缓存用例通过
+# AISBENCH_SIM_PREFIX_CACHE_CONFIG 显式开启。
+# 统计状态保存在服务进程内，断言相关指标时须以 PROCESS_NUM=1 启动服务。
+prefix_cache:
+  enabled: False         # 是否统计前缀缓存并按 Prometheus 格式暴露指标
+  block_size: 16         # 缓存块大小（词/字符），应与场景 tokenizer.block_size 保持一致
+  num_blocks: 1024       # 每个引擎可缓存的块数上限，超出后按 LRU 淘汰
+  engine_labels:         # 按 DP rank 顺序给出 engine 标签，需覆盖场景 service.dp_size
+    - engine-0
+  token_mode: char       # token 近似策略：whitespace 按空白切分，char 按固定字符数切分
+  chars_per_token: 4     # token_mode=char 时每个 token 近似的字符数

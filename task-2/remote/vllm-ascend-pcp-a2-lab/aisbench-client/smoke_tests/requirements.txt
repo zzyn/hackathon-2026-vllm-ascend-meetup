@@ -1,0 +1,3 @@
+-r ../requirements/smoke-shared.txt
+wcwidth
+cryptography

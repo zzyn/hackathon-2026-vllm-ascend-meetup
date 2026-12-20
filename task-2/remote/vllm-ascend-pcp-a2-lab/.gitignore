@@ -1,0 +1,6 @@
+results/
+outputs/
+__pycache__/
+*.pyc
+*.log
+aisbench-client/

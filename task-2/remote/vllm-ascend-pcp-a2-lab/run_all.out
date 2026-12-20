@@ -1,0 +1,85 @@
+################ pcp4-1k (experiments/exp1-pcp-batch-tuning/serve-pcp4-1k.sh) ################
+启动中，日志：logs/serve-pcp4-1k.log
+服务就绪
+│ Output Token Throughput │ total   │ 1.5301 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 1568.3585 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:47:18,552] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-1k/warmup/20261220_024638/performances/vllm-api-general-stream.
+
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-20 02:47:35,684] [ais_bench] [[32mINFO[0m] Current exp folder: results/pcp4-1k/32k/20261220_024720
+[2026-12-20 02:47:35,686] [ais_bench] [[32mINFO[0m] Keeping the first 4 prompts for dataset [synthetic]
+[2026-12-20 02:47:35,787] [ais_bench] [[32mINFO[0m] Starting inference tasks...
+[2026-12-20 02:47:35,790] [ais_bench] [[32mINFO[0m] Partitioned into 1 tasks.
+[2026-12-20 02:47:35,790] [ais_bench] [[32mINFO[0m] Merging datasets with the same model and inferencer...
+[?1049h[22;0;0t[1;24r(B[m[4l[?7h[?25l[24;1H[?12l[?25h[?1049l[23;0;0t[?1l>[2026-12-20 02:47:35,825] [ais_bench] [[33mWARNING[0m] Can't set cursor because of endwin() returned ERR, running in background mode
+[2026-12-20 02:47:35,825] [ais_bench] [[32mINFO[0m] Launch TasksMonitor, PID: 718448, Refresh interval: 0.5, Run in background: True
+Monitoring tasks progress:   0%|          | 0/1 [00:00<?, ?it/s][2026-12-20 02:47:35,827] [ais_bench] [[33mWARNING[0m] Failed to read status file 'results/pcp4-1k/32k/20261220_024720/status_tmp/tmp_vllm-api-general-stream_synthetic.json': [Errno 2] No such file or directory: 'results/pcp4-1k/32k/20261220_024720/status_tmp/tmp_vllm-api-general-stream_synthetic.json'. Attempting to clear and continuing.
+Monitoring tasks progress: 100%|██████████| 1/1 [01:19<00:00, 79.14s/it]Monitoring tasks progress: 100%|██████████| 1/1 [01:19<00:00, 79.14s/it]
+[2026-12-20 02:48:56,548] [ais_bench] [[32mINFO[0m] Inference tasks completed.
+[2026-12-20 02:48:56,550] [ais_bench] [[32mINFO[0m] Summarizing performance results...
+Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/4 [00:00<?, ?it/s]Calculating performance details: 100%|██████████| 4/4 [00:00<00:00,  4.42it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]Calculating performance details: 100%|██████████| 4/4 [00:01<00:00,  3.98it/s]
+/usr/local/python3.12.13/lib/python3.12/site-packages/plotly/offline/offline.py:150: UserWarning: 
+Unrecognized config options supplied: ['showLink']
+  warnings.warn(
+[2026-12-20 02:48:58,884] [ais_bench] [[32mINFO[0m] Request timeline and concurrency chart saved to results/pcp4-1k/32k/20261220_024720/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:48:58,884] [ais_bench] [[32mINFO[0m] The synthetic_plot has been saved in results/pcp4-1k/32k/20261220_024720/performances/vllm-api-general-stream/synthetic_plot.html
+[2026-12-20 02:48:58,887] [ais_bench] [[32mINFO[0m] Converting performance results for stage...
+[2026-12-20 02:48:58,887] [ais_bench] [[32mINFO[0m] Performance results conversion completed!
+[2026-12-20 02:48:58,887] [ais_bench] [[32mINFO[0m] Starting metrics calculation...
+[2026-12-20 02:48:58,894] [ais_bench] [[32mINFO[0m] Starting common metrics calculation...
+[2026-12-20 02:48:58,895] [ais_bench] [[32mINFO[0m] Adding units to metrics...
+[2026-12-20 02:48:58,895] [ais_bench] [[32mINFO[0m] Performance data calculation completed!
+[2026-12-20 02:48:58,896] [ais_bench] [[32mINFO[0m] Performance Results of task [vllm-api-general-stream/synthetic]: 
+╒══════════════════════════╤═════════╤══════════════════╤══════════════════╤══════════════════╤══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═════╕
+│ Performance Parameters   │ Stage   │ Average          │ Min              │ Max              │ Median           │ P75               │ P90               │ P99               │  N  │
+╞══════════════════════════╪═════════╪══════════════════╪══════════════════╪══════════════════╪══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═════╡
+│ E2EL                     │ total   │ 38042.2 ms       │ 15262.3 ms       │ 60766.3 ms       │ 38070.1 ms       │ 49422.6 ms        │ 56228.8 ms        │ 60312.5 ms        │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼──────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ TTFT                     │ total   │ 38042.0 ms       │ 15262.0 ms       │ 60766.1 ms       │ 38070.0 ms       │ 49422.5 ms        │ 56228.7 ms        │ 60312.4 ms        │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼──────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ ITL                      │ total   │ 0.2 ms           │ 0.1 ms           │ 0.3 ms           │ 0.1 ms           │ 0.2 ms            │ 0.2 ms            │ 0.3 ms            │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼──────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ InputTokens              │ total   │ 32768.0          │ 32768.0          │ 32768.0          │ 32768.0          │ 32768.0           │ 32768.0           │ 32768.0           │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼──────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokens             │ total   │ 1.0              │ 1.0              │ 1.0              │ 1.0              │ 1.0               │ 1.0               │ 1.0               │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼──────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokenThroughput    │ total   │ 0.0342 token/s   │ 0.0165 token/s   │ 0.0655 token/s   │ 0.0273 token/s   │ 0.041 token/s     │ 0.0557 token/s    │ 0.0645 token/s    │  4  │
+├──────────────────────────┼─────────┼──────────────────┼──────────────────┼──────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ PrefillTokenThroughput   │ total   │ 1119.659 token/s │ 539.2478 token/s │ 2147.033 token/s │ 896.1776 token/s │ 1342.5643 token/s │ 1825.2455 token/s │ 2114.8542 token/s │  4  │
+╘══════════════════════════╧═════════╧══════════════════╧══════════════════╧══════════════════╧══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═════╛
+╒═════════════════════════╤═════════╤═══════════════════╕
+│ Common Metric           │ Stage   │ Value             │
+╞═════════════════════════╪═════════╪═══════════════════╡
+│ Benchmark Duration      │ total   │ 60816.9873 ms     │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Requests          │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Failed Requests         │ total   │ 0                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Success Requests        │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Concurrency             │ total   │ 2.5021            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Max Concurrency         │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Request Throughput      │ total   │ 0.0658 req/s      │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Input Tokens      │ total   │ 131072            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Generated Tokens  │ total   │ 4                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Input Token Throughput  │ total   │ 2155.1873 token/s │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Output Token Throughput │ total   │ 0.0658 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 2155.2531 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛[2026-12-20 02:48:58,902] [ais_bench] [[32mINFO[0m] Performance Result files located in results/pcp4-1k/32k/20261220_024720/performances/vllm-api-general-stream.
+
+################ pcp4-4k (experiments/exp1-pcp-batch-tuning/serve-pcp4-4k.sh) ################
+启动中，日志：logs/serve-pcp4-4k.log
